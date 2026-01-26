@@ -12,13 +12,13 @@
 
 ## 📝 代码风格
 
-- **Prettier**: 项目配置了 Prettier，请确保编辑器开启了保存自动格式化。
-- **ESLint**: 提交前请修复所有的 ESLint 警告。
-- **组件命名**: 使用帕斯卡命名法 (PascalCase)，如 `MyComponent.tsx`。
-- **Hook 命名**: 使用 `use` 前缀，如 `usePlayerState.ts`。
+*   **Prettier**: 项目配置了 Prettier，请确保编辑器开启了保存自动格式化。
+*   **ESLint**: 提交前请修复所有的 ESLint 警告。
+*   **组件命名**: 使用帕斯卡命名法 (PascalCase)，如 `MyComponent.tsx`。
+*   **Hook 命名**: 使用 `use` 前缀，如 `usePlayerState.ts`。
 
 ## 🪵 日志规范
 
-- **Service/Facade 层**: 关键业务路径应记录日志。
-- **Error Handling**: 捕获到错误时，应记录错误堆栈。
-- **Debug**: 开发环境下的调试日志请使用 `console.debug`，生产环境构建会自动移除。
+*   **Service/Facade 层**: 关键业务路径应记录日志。
+*   **Error Handling**: 捕获到错误时，应记录错误堆栈。
+*   **Debug**: 开发环境下的调试日志请使用 `console.debug`，生产环境构建会自动移除。
